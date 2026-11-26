@@ -1,0 +1,17 @@
+# อัปโหลดขึ้น Vercel เฉพาะที่ build ต้องใช้ (allow-list) — ห้ามมี .env*, ผลทดสอบ, ไฟล์งานชั่วคราว, รูป/วิดีโอที่ไม่ได้ใช้ในเว็บ
+/*
+!/src
+!/public
+!/package.json
+!/package-lock.json
+!/next.config.ts
+!/tsconfig.json
+!/next-env.d.ts
+!/eslint.config.mjs
+.env*
+# ไฟล์ทดสอบ (import ตัวช่วยจาก scripts/ ที่ไม่ได้อัปโหลด — build จะ type-check แล้วล้ม)
+*.test.ts
+*.test.tsx
+*.test.mts
+# โมเดลครู 3D 73–115 MB (เกินขีด 100 MB/ไฟล์ของ Vercel) — โหมดที่ใช้ถูกปิดด้วย HEAVY_TEACHER_MODELS=false
+/public/models

@@ -1,0 +1,63 @@
+{
+  "name": "class-plus",
+  "version": "1.0.0",
+  "description": "Class+ — Next-Generation Classroom Operating System & 3D Interactive EdTech Suite",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "npx tsx --test src/lib/edurtap-engine.test.ts src/lib/tug-of-war/rules.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.30.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@shadergradient/react": "^2.4.20",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.117.3",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/three": "^0.186.0",
+    "canvas-confetti": "^1.9.4",
+    "docx": "^9.12.0",
+    "exceljs": "^4.4.0",
+    "framer-motion": "^14.3.0",
+    "jspdf": "^4.2.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.58.0",
+    "next": "^16.4.6",
+    "qrcode": "^1.5.4",
+    "qrcode.react": "^4.2.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "shadergradient": "^1.3.5",
+    "swr": "^2.5.1",
+    "three": "^0.186.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zod": "^4.6.7",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.11",
+    "@playwright/test": "^1.64.1",
+    "@tailwindcss/turbopack": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.4.6",
+    "ffmpeg-static": "^5.3.0",
+    "pdfjs-dist": "^3.11.174",
+    "playwright": "^1.64.1",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "^11.1.1"
+    }
+  }
+}

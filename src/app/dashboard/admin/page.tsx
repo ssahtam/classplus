@@ -1,0 +1,21 @@
+"use client";
+
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+
+export default function AdminIndexPage() {
+  const router = useRouter();
+
+  useEffect(() => {
+    router.replace("/dashboard/admin/payments");
+  }, [router]);
+
+  return (
+    <div className="min-h-screen bg-[#FAF6EE] flex items-center justify-center p-4">
+      <div className="flex flex-col items-center gap-3">
+        <div className="h-10 w-10 animate-spin rounded-full border-4 border-slate-900 border-t-transparent" />
+        <p className="text-xs font-black text-slate-700">กำลังเข้าสู่ศูนย์ควบคุมแอดมิน...</p>
+      </div>
+    </div>
+  );
+}
